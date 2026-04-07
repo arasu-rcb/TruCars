@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .admin-header {
+    height: 5rem;
+  }
+
+  .admin-sidebar {
+    top: 5rem;
+    width: 16rem;
+  }
+
+  .admin-main-content {
+    min-height: 100vh;
+    padding-top: 5rem;
+  }
+
+  @screen lg {
+    .admin-main-content {
+      padding-left: 16rem;
+    }
+  }
+}
